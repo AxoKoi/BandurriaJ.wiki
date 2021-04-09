@@ -15,7 +15,7 @@ As soon as you extract the zip file, you can click on the .exe file. Bandurria s
 Then, you can create your first catalogue by right clicking on catalogues and then click on "add new catalogue".
 ![AddCatalogue.png](AddCatalogue.png)
 
-##Import a CD
+## Import a CD
 You can import a CD from your CD-Reader by clicking on import and then from CD reader.
 
 ## Smart Search
